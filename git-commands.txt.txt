@@ -1,0 +1,19 @@
+Common Git Commands
+
+1. git init
+   Initializes a new Git repository.
+
+2. git add .
+   Adds files to staging area.
+
+3. git commit -m "message"
+   Saves changes with a message.
+
+4. git branch
+   Shows all branches.
+
+5. git checkout -b branch-name
+   Creates and switches to a new branch.
+
+6. git push origin branch-name
+   Pushes branch to GitHub.
